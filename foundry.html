@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dept 2: Foundry & Lost-Wax Casting</title>
+  <style>
+    body { background: #0d1117; color: #e6edf3; font-family: monospace; margin: 20px; }
+    .box { border: 1px solid #f0883e; background: #16100c; padding: 20px; margin-top: 15px; }
+    a { color: #58a6ff; text-decoration: none; border: 1px solid #30363d; padding: 5px 10px; }
+  </style>
+</head>
+<body>
+
+  <a href="index.html">← Back to Main Manual</a>
+  <h1>DEPT 2: METALLURGY & LOST-WAX CASTING</h1>
+
+  <div class="box">
+    <h3>MOLD CROSS-SECTION: CHASSIS & LENS BARREL (ALLOY: BRASS / AL-6061)</h3>
+    <svg width="600" height="260" style="border: 1px dashed #f0883e; background: #0a0705;">
+      <!-- Ceramic Shell Mold -->
+      <rect x="120" y="40" width="360" height="180" fill="none" stroke="#d29922" stroke-width="3" />
+      <text x="130" y="30" fill="#d29922" font-size="12">REFRACTORY CERAMIC SHELL MOLD</text>
+
+      <!-- Pouring Sprue (Funnel) -->
+      <polygon points="280,40 320,40 305,80 295,80" fill="none" stroke="#ff7b72" stroke-width="2" />
+      <text x="330" y="65" fill="#ff7b72" font-size="11">MOLTEN POURING SPRUE (1050°C)</text>
+
+      <!-- Wax/Metal Cavity for Camera Body -->
+      <rect x="180" y="80" width="240" height="110" fill="none" stroke="#00ffcc" stroke-width="2" />
+      <text x="215" y="140" fill="#00ffcc" font-size="12">CASTING CAVITY (WALL: 3.5mm)</text>
+
+      <!-- Air Vent Channels -->
+      <line x1="180" y1="80" x2="180" y2="40" stroke="#8b949e" stroke-dasharray="3,3" />
+      <line x1="420" y1="80" x2="420" y2="40" stroke="#8b949e" stroke-dasharray="3,3" />
+      <text x="130" y="65" fill="#8b949e" font-size="10">GAS VENT</text>
+    </svg>
+
+    <p><strong>Process Flow:</strong> 1. Wax Pattern Carving → 2. Ceramic Slurry Coating → 3. Dewaxing Furnace → 4. Molten Metal Pouring → 5. CNC Face Milling.</p>
+  </div>
+
+</body>
+</html>
