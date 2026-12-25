@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dept 3: Electronics & Sensor PCB</title>
+  <style>
+    body { background: #0d1117; color: #e6edf3; font-family: monospace; margin: 20px; }
+    .box { border: 1px solid #3fb950; background: #0b1610; padding: 20px; margin-top: 15px; }
+    a { color: #58a6ff; text-decoration: none; border: 1px solid #30363d; padding: 5px 10px; }
+  </style>
+</head>
+<body>
+
+  <a href="index.html">← Back to Main Manual</a>
+  <h1>DEPT 3: ELECTRONICS, SENSOR & SHUTTER PCB</h1>
+
+  <div class="box">
+    <h3>PCB SCHEMATIC & PINOUT ROUTING (2-LAYER FR4 BOARD)</h3>
+    <svg width="600" height="260" style="border: 1px dashed #3fb950; background: #050d08;">
+      <!-- Main PCB Outline -->
+      <rect x="100" y="30" width="400" height="200" rx="10" fill="none" stroke="#3fb950" stroke-width="2" />
+      
+      <!-- CMOS Image Sensor Chip -->
+      <rect x="140" y="70" width="100" height="100" fill="none" stroke="#00ffcc" stroke-width="2" />
+      <text x="150" y="125" fill="#00ffcc" font-size="11">CMOS SENSOR</text>
+
+      <!-- Microcontroller IC -->
+      <rect x="330" y="80" width="90" height="80" fill="none" stroke="#58a6ff" stroke-width="2" />
+      <text x="345" y="125" fill="#58a6ff" font-size="11">ISP / MCU</text>
+
+      <!-- Copper PCB Traces (Data & Power Lines) -->
+      <line x1="240" y1="95" x2="330" y2="95" stroke="#ffff00" stroke-width="2" />
+      <text x="250" y="88" fill="#ffff00" font-size="10">MIPI DATA BUS</text>
+
+      <line x1="240" y1="145" x2="330" y2="145" stroke="#ff7b72" stroke-width="2" />
+      <text x="255" y="160" fill="#ff7b72" font-size="10">3.3V POWER RAIL</text>
+
+      <!-- Shutter Trigger Switch -->
+      <circle cx="460" cy="120" r="15" fill="none" stroke="#ff7b72" stroke-width="2" />
+      <line x1="420" y1="120" x2="445" y2="120" stroke="#ff7b72" stroke-width="2" />
+      <text x="435" y="95" fill="#ff7b72" font-size="10">SHUTTER TRIG</text>
+    </svg>
+
+    <p><strong>Circuit Specs:</strong> Operating Voltage: 3.3V DC | Shutter Trigger Delay: &lt; 2ms | PCB Trace Width: 0.25mm.</p>
+  </div>
+
+</body>
+</html>
